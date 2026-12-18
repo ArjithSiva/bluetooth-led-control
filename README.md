@@ -1,4 +1,4 @@
-# 05 — Bluetooth LED Control
+# Bluetooth LED Control
 
 Control an LED from your phone over Bluetooth. Send `1` to turn it on, `0` to turn it off,
 using any generic "Bluetooth Terminal" app (e.g. "Serial Bluetooth Terminal" on Android).
